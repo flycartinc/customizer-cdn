@@ -3,7 +3,7 @@
     "name": "Translation",
     "label": "Compatibility",
     "author": "Flycart",
-    "version": "1.0.0",
+    "version": "3.0.0",
     "description": "The add-on helps you translate Discount Rules using plugins WPML and Loco Translate.",
     "icon_url": "https://static.flycart.net/discount_rule/icons-v3/wdr-translate.png",
     "addon_url": "https://www.flycart.org/discount-rules-add-ons",
@@ -13,8 +13,8 @@
     "settings_url": "",
     "is_external": true,
     "requires": {
-      "wp": "5.3",
-      "wc": "4.4",
+      "wp": "7.1",
+      "wc": "11.3",
       "wdr_core": "3.0",
       "wdr_pro": "3.0"
     },
@@ -24,7 +24,7 @@
         "url": "https://wpml.org",
         "file": "sitepress-multilingual-cms/sitepress.php"
       },
-      "logo_translate": {
+      "loco_translate": {
         "name": "Loco Translate",
         "url": "https://wordpress.org/plugins/loco-translate",
         "file": "loco-translate/loco.php"
@@ -36,7 +36,7 @@
     "name": "Multi-currency",
     "label": "Compatibility",
     "author": "Flycart",
-    "version": "1.0.0",
+    "version": "3.0.0",
     "description": "This adds support for popular multi-currency plugins with Discount Rules.",
     "icon_url": "https://static.flycart.net/discount_rule/icons-v3/wdr-multi-currency-compatibility.png",
     "addon_url": "https://www.flycart.org/discount-rules-add-ons",
@@ -46,16 +46,16 @@
     "settings_url": "",
     "is_external": true,
     "requires": {
-      "wp": "5.3",
-      "wc": "4.4",
+      "wp": "7.1",
+      "wc": "11.3",
       "wdr_core": "3.0",
       "wdr_pro": "3.0"
     },
     "dependencies": {
-      "wpml": {
-        "name": "WPML",
-        "url": "https://wpml.org",
-        "file": "sitepress-multilingual-cms/sitepress.php"
+      "wcml": {
+        "name": "WPML Multilingual & Multicurrency for WooCommerce",
+        "url": "https://wordpress.org/plugins/woocommerce-multilingual/",
+        "file": "woocommerce-multilingual/wpml-woocommerce.php"
       },
       "villa_theme_free": {
         "name": "CURCY - Multi Currency for WooCommerce",
@@ -63,12 +63,12 @@
         "file": "woo-multi-currency/woo-multi-currency.php"
       },
       "villa_theme_pro": {
-        "name": "CURCY - WooCommerce Multi Currency Premium",
+        "name": "CURCY – WooCommerce Multi Currency – Currency Switcher",
         "url": "https://villatheme.com/extensions/woo-multi-currency/",
         "file": "woocommerce-multi-currency/woocommerce-multi-currency.php"
       },
       "realmag": {
-        "name": "FOX – Currency Switcher Professional for WooCommerce",
+        "name": "FOX - Currency Switcher Professional for WooCommerce",
         "url": "https://wordpress.org/plugins/woocommerce-currency-switcher/",
         "file": "woocommerce-currency-switcher/index.php"
       },
@@ -76,6 +76,16 @@
         "name": "Currency Switcher for WooCommerce",
         "url": "https://wpwham.com/products/currency-switcher-for-woocommerce/",
         "file": "currency-switcher-woocommerce/currency-switcher-woocommerce.php"
+      },
+      "aelia": {
+        "name": "Aelia Currency Switcher for WooCommerce",
+        "url": "https://aelia.co/shop/currency-switcher-woocommerce/",
+        "file": "woocommerce-aelia-currencyswitcher/woocommerce-aelia-currencyswitcher.php"
+      },
+      "yith": {
+        "name": "YITH Multi Currency Switcher for WooCommerce",
+        "url": "https://wordpress.org/plugins/yith-multi-currency-switcher-for-woocommerce/",
+        "file": "yith-multi-currency-switcher-for-woocommerce/init.php"
       }
     },
     "is_pro": false
@@ -84,7 +94,7 @@
     "name": "WPML",
     "label": "Compatibility",
     "author": "Flycart",
-    "version": "1.0.0",
+    "version": "3.0.0",
     "description": "This adds compatibility for WPML plugin.",
     "icon_url": "https://static.flycart.net/discount_rule/icons-v3/wdr-wpml-compatibility.png",
     "addon_url": "https://www.flycart.org/discount-rules-add-ons",
@@ -94,8 +104,8 @@
     "settings_url": "",
     "is_external": true,
     "requires": {
-      "wp": "5.3",
-      "wc": "4.4",
+      "wp": "7.1",
+      "wc": "11.3",
       "wdr_core": "3.0",
       "wdr_pro": "3.0"
     },
@@ -109,11 +119,11 @@
     "is_pro": false
   },
   "wdr-filter-collections": {
-    "name": "Collection Filter",
-    "label": "Compatibility",
+    "name": "Collections",
+    "label": "Features",
     "author": "Flycart",
-    "version": "1.0.0",
-    "description": "This add-on use set more complex filters",
+    "version": "3.0.0",
+    "description": "Group products once (products, categories, tags, attributes, SKU, on sale) and use the group in many rules: the Collections filter and Buy X Get Y - Collections.",
     "icon_url": "https://static.flycart.net/discount_rule/icons-v3/wdr-collections.png",
     "addon_url": "https://www.flycart.org/discount-rules-add-ons",
     "download_url": "",
@@ -122,13 +132,13 @@
     "settings_url": "",
     "is_external": true,
     "requires": {
-      "wp": "5.3",
-      "wc": "8.7",
+      "wp": "7.1",
+      "wc": "11.3",
       "wdr_core": "3.0",
       "wdr_pro": "3.0"
     },
     "dependencies": {},
-    "is_pro": false
+    "is_pro": true
   },
   "wholesale": {
     "name": "Whole Sale",
